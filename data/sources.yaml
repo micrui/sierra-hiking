@@ -70,22 +70,10 @@ sources:
     publisher: "Avalanche.org"
     date_checked: 2026-12-21
     volatility: low
-  - url: "https://avalanche.org/avalanche-encyclopedia/terrain/slope-characteristics/slope-angle/"
-    publisher: "Avalanche.org"
-    date_checked: 2026-12-21
-    volatility: low
   - url: "https://avalanche.org/avalanche-encyclopedia/terrain/avalanche-terrain-exposure/avalanche-path/"
     publisher: "Avalanche.org"
     date_checked: 2026-12-21
     volatility: low
-  - url: "https://avalanche.org/avalanche-tutorial/get-the-training.php"
-    publisher: "Avalanche.org"
-    date_checked: 2026-12-21
-    volatility: low
-  - url: "https://nps.gov/seki/planyourvisit/river-safety.htm"
-    publisher: "National Park Service"
-    date_checked: 2026-12-21
-    volatility: high
   - url: "https://andrewskurka.com/backcountry-navigation-skills-knowledge-checklist/"
     publisher: "Andrew Skurka"
     date_checked: 2026-12-21

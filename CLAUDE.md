@@ -17,15 +17,15 @@ Stop where Mike says stop. Only Mike's own words open the next phase.
 
 Mike's direction, 2026-12-21: the site is built around four themed seasons. It opens with trips that suit current conditions, and the reader can click over to the other seasons. Differences to cover include flowers, thunderstorms, water, heat, and mosquitoes. Details are in OUTLINE.md section 1a.
 
-## Avalanche risk
+## Risk
 
-Mike's rule, 2026-12-21. It applies to every page, plan, and conditions note.
+Mike's direction, 2026-12-21. Do not over-rotate on risk. We identify risk, we don't invent it.
 
-- If there is any avalanche risk at all, say so, say in which seasons, and link to how to assess it.
-- If the risk is unknown, say it is unknown and treat the route as avalanche terrain whenever it is snow-covered. Never write that a route is clear without a source or Mike's word.
-- Mike's lines: no peak bagging in snow, and no travel through avalanche terrain, without avalanche training. Castle Peak in winter is serious and not recommended without training.
-- Snow travel inside those limits can be fun and chill. Say that too. Plain facts, no drama.
-- Teach people to recognize avalanche terrain and stay out of it. Do not teach travel through it.
+- One page covers risks and hazards and how to think about them. Other pages don't repeat it.
+- On that page: Use my order, labeled as mine. Use individual incident reports to show how each hazard plays out for people on foot. ("My" is Mike.) His text is in `notes/risks-page-mike.md`.
+- Where avalanche risk has been identified on a trip, by a source or by Mike, say so and say how to assess it. As of this date that is trips 2, 3, 13, 16, and 23. Do not add a warning because risk is unknown.
+- Mike's lines: no peak bagging in snow and no travel through avalanche terrain without training. Castle Peak in winter is serious and not recommended without it. Do not define training. Do not present it as protection.
+- Snow travel inside those limits can be fun and chill. Say that too.
 
 ## Voice
 
@@ -47,6 +47,10 @@ Mike's rule, 2026-12-21. It applies to every page, plan, and conditions note.
 - Weigh sources by provenance. Where the cautious answer and the commercial answer agree (filters, gear, "always treat" advice), say what the evidence shows and how strong it is.
 - Where there is scientific consensus, state it. Don't call settled things contested.
 - Cover hygiene alongside water. The evidence puts it there.
+- An outcome is not a cause. Before using any count, ask who is in it, what they were doing, and whether the cause was established. If the source doesn't say, don't use the number to support the claim.
+- Diarrhea is not waterborne illness. Boulware 2004 is self-reported diarrhea from any cause. Never cite it as a rate of getting sick from water.
+- Park death totals are not hiker deaths. Falls in Yosemite include climbers and people on domes. Drownings include swimmers. Don't rank hazards for backpackers from park totals.
+- If no source isolates backpackers, say so, or use my judgment and label it mine. ("My" is Mike.)
 - Where a free source already covers something well, link to it instead of rewriting it. Example, Leave No Trace on catholes: https://lnt.org/learn/principle-3
 
 ## Links
@@ -88,6 +92,6 @@ Vetted in an earlier conversation. Re-read each one before using it. The descrip
 - Forrester, Clow et al. 2017, Environmental Management, doi:10.1007/s00267-017-0899-z. Yosemite: effects of pack stock and backpackers detectable but relatively minor, most pronounced in storms.
 - Clow et al. 2013, Environmental Management, doi:10.1007/s00267-013-0166-x. Sequoia and Kings Canyon: low E. coli overall, higher below areas with both stock and backpacker use.
 - Welch 2000, Int J Infect Dis, doi:10.1016/S1201-9712(00)90102-4. Minimal evidence linking backcountry water to giardiasis; put more emphasis on handwashing.
-- Boulware 2004, J Travel Med, doi:10.2310/7060.2004.13621. Appalachian Trail: consistent water treatment and good hygiene both lowered diarrhea risk. Routine handwashing with soap after urinating and defecating had a relative risk of 0.11.
+- Boulware 2004, J Travel Med, doi:10.2310/7060.2004.13621. Appalachian Trail: consistent water treatment and good hygiene both lowered diarrhea risk. Routine handwashing with soap after urinating and defecating had a relative risk of 0.11. This is self-reported diarrhea from any cause, not a rate of getting sick from water.
 
 Recipes: Mike rates Andrew Skurka's as the best on the net. Link them: https://andrewskurka.com/tag/backpacking-meal-recipes/

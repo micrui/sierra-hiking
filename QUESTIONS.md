@@ -4,7 +4,7 @@
 
 Answer in any order, as roughly as you like. Voice memos transcribed are fine. Skip what bores you. The first four groups unlock the most.
 
-### Judgment and turnaround lines
+### Risks, hazards, and turnaround lines
 1. You gave two lines: no 40-degree snow slope, and turn around at a rushing river. What are the others? Think lightning, time of day, a partner who is struggling, smoke, being alone.
 2. Tell me about a time you turned around. What did you see, and what did you do next?
 3. Was there a time you didn't turn around and should have?
@@ -92,9 +92,7 @@ Answer in any order, as roughly as you like. Voice memos transcribed are fine. S
 57. Do you want to say anything about the February 2026 avalanche, or keep it to the facts and the report?
 
 ### Avalanche and snow
-58. When you say training, what do you mean? A named course, a level, practice every year?
-59. What training do you have, and do you carry a beacon, shovel, and probe?
-60. Is a trained partner enough for someone who isn't trained?
+58 to 60. Answered 2026-12-21: training is up to the reader, and the site does not define it.
 61. On the usual way to Peter Grubb Hut in winter, is there any spot under or on a steep slope? Where do you go to avoid it?
 62. What is a fun, chill snow day for you? Where, and what makes it chill?
 
@@ -108,9 +106,8 @@ Unsourced so far. Each needs a source opened and read.
 - Mt. Whitney: rules for JMT hikers who finish at Whitney Portal. The Inyo pages I read don't say.
 - Four seasons table: winter water, mosquitoes outside June and July, heat outside summer.
 - Castle Peak: overnight permit rule, summer water, winter terrain from an avalanche source.
-- Slope check of every trip route on a shaded map, starting with the Peter Grubb Hut route.
+- Incident reports for people on foot, one or more for each hazard on the risks page.
 - Eastern Sierra Avalanche Center: exact forecast area from its own site.
-- Avalanche course levels and what each covers.
 - The full February 2026 avalanche report has not been read.
 - Northbound JMT: a page from an issuing agency that lists the usual starts.
 - Inyo permit fees. The fee section did not load.

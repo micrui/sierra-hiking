@@ -1,0 +1,16 @@
+# Risks page, Mike's own words
+
+From Mike, 2026-12-21. Source text for the risks page. Do not rewrite it. The order of hazards is his, labeled as his.
+
+Some hazards come with the trail. Falls kill the most people, then high water. After that it's cold, heat, rockfall, lightning, and avalanche. I'm sure with some creativity you can find another way. They're there whether you are or not. You can't fix them. You can pick your time, or go somewhere else. You should know what to do and have what you need, both in your bag and in your brain.
+
+Some hazards you bring with you. You're tired. You started late. You told everyone you'd make the pass. You told your boss you would be back on Monday. These are what turn the first list into something that gets you killed. An icy traverse you should skip becomes "it's only 50 feet." A creek you should cross in the morning, when it's lower, becomes "I'll unbuckle my pack and use my poles." You should do both of those things. They don't make it a good crossing.
+
+You can fix these, usually by eating something, sitting down, or turning around.
+
+## His notes for the rest of the page
+
+- Being fully present is really hard. So is not looking forward: wet shoes in the morning, missing the Monday meeting, "I told my buddies I would finish this."
+- The habit of turning around, sitting down, and thinking things through is hard to form.
+- Who the site is not for: athletes peak bagging on schedules timed to the minute.
+- Training is whatever the reader thinks it is. The site does not define it. Avalanches kill, and training did not prevent the February 2026 deaths.
