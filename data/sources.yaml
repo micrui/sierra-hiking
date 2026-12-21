@@ -286,3 +286,51 @@ sources:
     publisher: "Andrew Skurka"
     date_checked: 2026-12-21
     volatility: low
+  - url: "https://nps.gov/seki/planyourvisit/backpacking-safety.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://home.nps.gov/yose/blogs/hiker-seriously-injured-after-slipping-on-granite.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.nps.gov/yose/blogs/getting-damaged-on-a-routine-hike.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.nps.gov/yose/blogs/Solo-Hiker-Injured-Near-Dewey-Point.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.nps.gov/yose/blogs/a-winter-trail-run-to-half-dome-nearly-ends-in-disaster.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.nps.gov/yose/blogs/a-hike-into-winter-ends-early.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.nps.gov/yose/blogs/heat-stroke-on-a-hot-summer-day.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://home.nps.gov/yose/blogs/lucky-encounters-with-lightning.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://thetrek.co/lightning-strike-kills-backpacker-near-muir-trail-ranch/"
+    publisher: "The Trek"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.nps.gov/yose/blogs/when-the-road-opens-before-the-trails-are-passable.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.backpacker.com/trips/missing-found-river-kings/?scope=anon"
+    publisher: "Backpacker"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.monosar.org/missions/2025/10/31/october-26-2025-25-630-42"
+    publisher: "Mono County Search and Rescue"
+    date_checked: 2026-12-21
+    volatility: low

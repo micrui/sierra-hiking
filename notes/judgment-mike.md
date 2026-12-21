@@ -36,3 +36,11 @@ He asked whether this is too prescriptive.
 "The creek at mile 13 is like every other day during a high snow year. Snowcups on steep slopes, During my last hike? no creek was high in autumn. the challenge is now: find water haha.
 
 this page is just a note on judgement, and what forces bad judgments in my mind is overplanning to an agressive schedule. hike your hike, but hitting miles and ending exhausted makes everything worse. accidents with fragile lightweight gear, bad decisions for crossings, catching a rock and going for a tumble. all these have happened to me"
+
+## Rewrite direction, from Mike, 2026-12-21
+
+"This may need a rewrite. The point is goal orientation and fatigue turn up the volume on the objective hazards. Nothing new here, but the actionable insight is to stay within yourself and your abilities. Consider adding a day and allowing the hike to tell you when to cash in a few of those hours. Stay on this side of the pass, a little lower and more comfortable for you and your 16 oz shelter. Stay on this side of the creek, it will be lower in the early morning. We've had our worst accidents moving too fast and too long on the last day, dreaming of tge burger and to trying catch the grill open."
+
+## Water crossings, from Mike, same message
+
+"We need a section on water crossing. Shoes on (saves tons of time, this is why we dont wear "waterproof shoes", they turn into waterproof buckets, and also it sucks to step on sharp shit in the water) poles in each hand if you have them (three points of contact is idea), consider finding a stick if practical and tge water looks fast. Unbuckle your pack but recognize a lost pack leads right to evac. Is there a safer way up or downstream? Emergency beacon or sat phone securly on you, not the pack. If you lose your pack its probably time to find a teailhead or hit the button"

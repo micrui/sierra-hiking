@@ -39,7 +39,7 @@ Contents: 1. Site map. 1a. Four seasons. 1b. Judgment. 2. Trip candidates. 3. In
 | Seasons and snowpack (new) | When the high country opens and how to tell | Snowpack, pass and road openings | How to read a snow year | How you decide a trip is too early |
 | Weather (new) | Storms, lightning, heat, smoke | Forecast and smoke links | Patterns and responses | Your off-the-pass time, your smoke line |
 | Altitude (new) | Going up at a sensible rate | Medical guidelines, slowly | Acclimatization | How it treats you, how you stage a first night |
-| River crossings (new) | When to cross, wait, or turn around | Bridge status, flow links | Assessment and technique | Your line on moving water |
+| Water crossings (new, [draft](notes/water-crossings-draft.md)) | When to cross, wait, or turn around, and how Mike crosses | Bridge status, flow links | Assessment and technique | Your line on moving water |
 | Snow travel (new) | Snow for hikers, early season and winter | Avalanche center links | Assessment | Your line on slope angle, what you carry |
 | Bears and food storage (new) | What each agency requires | Canister rules, by area | Camp habits | Bear encounters, how you handle camp |
 | First aid (new) | What a WFR carries and handles, and when to call for help | Medical guidelines, slowly | Kit logic | Your kit, what you have actually treated |
@@ -118,7 +118,7 @@ One page carries it, called Judgment. The rest of the site stays relaxed.
 
 - **The text is yours**, kept word for word in [notes/judgment-mike.md](notes/judgment-mike.md). It has two parts: hazards that come with the trail, and hazards you bring with you.
 - **The order is yours**, labeled as yours. No ranking from park totals. Individual incident reports show how each hazard plays out for people on foot. A first set is in [notes/incidents.md](notes/incidents.md).
-- **It is a short note.** The point is overplanning to an aggressive schedule. Working draft: [notes/judgment-draft.md](notes/judgment-draft.md). Incident reports go to the topic pages they fit, such as River crossings and Weather.
+- **It is a short note.** The point is that goals and fatigue turn up the volume on the hazards already there. Working draft: [notes/judgment-draft.md](notes/judgment-draft.md). Incident reports go to the topic pages they fit, such as Water crossings and Weather.
 
 ### Avalanche
 

@@ -1,28 +1,29 @@
 # Judgment
 
-Working draft, not a published page. All of it is Mike's words, tidied and put in order. Claude's edits are listed at the bottom.
+Working draft 2, not a published page. Mike's words, tidied and put in order. Claude's edits are listed at the bottom.
 
 ---
 
-What forces bad judgment, in my mind, is overplanning to an aggressive schedule. Hike your hike. But hitting miles and ending exhausted makes everything worse. Accidents with fragile lightweight gear. Bad decisions at crossings. Catching a rock and going for a tumble. All of these have happened to me.
+The mountains come with hazards. In my order: falls kill the most people, then high water. After that it's cold, heat, rockfall, lightning, and avalanche. They're there whether you are or not. You can't fix them.
 
-Some hazards come with the trail. In my order: falls kill the most people, then high water. After that it's cold, heat, rockfall, lightning, and avalanche. They're there whether you are or not. You can't fix them. You can pick your time, or go somewhere else. You should know what to do and have what you need, both in your bag and in your brain.
+Goals and fatigue turn up the volume on all of them. You're tired. You started late. You told everyone you'd make the pass. An icy traverse you should skip becomes "it's only 50 feet."
 
-Some hazards you bring with you. You're tired. You started late. You told everyone you'd make the pass. You told your boss you would be back on Monday. An icy traverse you should skip becomes "it's only 50 feet." A creek you should cross in the morning, when it's lower, becomes "I'll unbuckle my pack and use my poles." You should do both of those things. They don't make it a good crossing.
+We've had our worst accidents on the last day, moving too fast and too long, dreaming of the burger and trying to catch the grill open.
 
-You can fix these, usually by eating something, sitting down, or turning around.
+Nothing new here. Stay within yourself and your abilities.
 
-In a high snow year this is every other day. There's a high creek. It was on the map at mile 13. The day is now 13 miles, not 16. That only works if you don't need 16 miles to make a flight.
+Consider adding a day, and let the hike tell you when to cash in a few of those hours. Stay on this side of the pass, a little lower and more comfortable for you and your 16 oz shelter. Stay on this side of the creek. It will be lower in the early morning. The creek was on the map at mile 13. The day is now 13 miles, not 16.
 
-So if you have a flight in on day 0 and out on day 8, don't pack in a 7-day hike. Plan a 4-day hike with some options to extend. Same with a pass. Racing over it before the weather is a bad idea. Stay in camp, wake up at 5, and hit it in the early morning.
+If you have a flight in on day 0 and out on day 8, that's better as a 4-day hike with some options to extend than a 7-day hike.
 
-Being present is simple. Don't be in a situation where you're trading safety for tomorrow's mileage. It's enormously difficult.
+Hike your hike. But hitting miles and ending exhausted makes everything worse. Accidents with fragile lightweight gear, bad decisions at crossings, catching a rock and going for a tumble. All of these have happened to me.
+
+Most of it you can fix by eating something, sitting down, or turning around.
 
 ---
 
 ## What Claude changed
 
-- "In my order" is added, so the list reads as yours and not as a statistic.
-- "That only works if you don't need 16 miles to make a flight" joins two of your points.
-- "This is every other day" comes from your line about high snow years.
-- Cut: Claude's paragraphs, the rescue example, and the line about athletes being on the wrong page, which pulls against "hike your hike."
+- "The mountains come with hazards" and "In my order" are added.
+- "Most of it you can fix" shortens your earlier line, "You can fix these, usually by eating something, sitting down, or turning around."
+- Left out for length: the Monday meeting, being present, and the 5 AM pass. "Stay on this side of the pass" carries the last one. All are still in judgment-mike.md.
