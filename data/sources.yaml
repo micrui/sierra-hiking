@@ -6,6 +6,54 @@ sources:
     publisher: "US Geological Survey"
     date_checked: 2026-12-21
     volatility: low
+  - url: "https://www.nps.gov/yose/planyourvisit/seasons.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://home.nps.gov/yose/planyourvisit/wilderness_safety.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.nps.gov/yose/planyourvisit/wildcond.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.nps.gov/yose/learn/nature/wildflowerviewing.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://fs.usda.gov/r05/stanislaus/recreation/emigrant-wilderness-highway-108-access"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.hikingproject.com/trail/7020356/castle-peak-out-and-back"
+    publisher: "Hiking Project (user-made)"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.fs.usda.gov/r05/tahoe/recreation/castle-valley-road"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://backcountryskimaps.com/blog/grubb-hut-skiing/"
+    publisher: "Backcountry Ski Maps"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://fs.usda.gov/r05/tahoe/recreation/donner-summit-snowpark"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.clairtappaanlodge.com/peter-grubb-hut"
+    publisher: "Clair Tappaan Lodge"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://en.wikipedia.org/wiki/2026_Lake_Tahoe_avalanche"
+    publisher: "Wikipedia"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://snowbrains.com/castle-peak-avalanche-official-report/"
+    publisher: "SnowBrains"
+    date_checked: 2026-12-21
+    volatility: high
   - url: "https://andrewskurka.com/backcountry-navigation-skills-knowledge-checklist/"
     publisher: "Andrew Skurka"
     date_checked: 2026-12-21
@@ -123,10 +171,6 @@ sources:
     date_checked: 2026-12-21
     volatility: high
   - url: "https://fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd947484.pdf"
-    publisher: "US Forest Service"
-    date_checked: 2026-12-21
-    volatility: high
-  - url: "https://fs.usda.gov/r05/stanislaus/recreation/emigrant-wilderness-highway-108-access"
     publisher: "US Forest Service"
     date_checked: 2026-12-21
     volatility: high

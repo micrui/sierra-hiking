@@ -15,6 +15,10 @@ The cost is Hugo's template language, which is harder to read than plain HTML, i
 
 It would do the job. But it is mid-change: it was [renamed Build Awesome in March 2026](https://www.11ty.dev/blog/feed.xml), its version 4 was still in alpha when last mentioned there, and it was raising money for a paid product on Kickstarter. It is also distributed through npm, which means more dependencies to watch.
 
+## Season tabs
+
+The four seasons need no framework. Each trip builds as plain pages, one address a season, with a color theme for each.
+
 ## Left for later
 
 Hosting, domain, and theme. None affects the outline or the mock.

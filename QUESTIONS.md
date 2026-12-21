@@ -78,9 +78,18 @@ Answer in any order, as roughly as you like. Voice memos transcribed are fine. S
 
 ### Permits and trips
 47. How do you get permits in practice: book early, or watch for cancellations?
-48. Mark the 22 trips: done, want, or cut.
+48. Mark the 23 trips: done, want, or cut.
 49. What is missing from the list that you would send a friend to?
 50. Are there places you would rather not name?
+
+### Four seasons
+51. Castle Peak and Peter Grubb Hut: which seasons have you been there, and how do you travel in winter, on snowshoes or skis?
+52. Walk the same trail four times in your head. What do you notice first in each season?
+53. When does the hut or the peak become a no for you in winter? What do you check that morning?
+54. How do you get water there in February, and in September?
+55. When are the mosquitoes worst, and when do they quit?
+56. Which of the 23 trips do you do in more than one season?
+57. Do you want to say anything about the February 2026 avalanche, or keep it to the facts and the report?
 
 ## TK list
 
@@ -90,6 +99,9 @@ Unsourced so far. Each needs a source opened and read.
 - Route or length: Domeland (9), Granite Chief from the west (13), Carson Pass to Fourth of July Lake (16), Jennie Lakes loop (19).
 - North Yuba Trail (11): permit rule, current condition, and a better source than a 2004 bike page.
 - Mt. Whitney: rules for JMT hikers who finish at Whitney Portal. The Inyo pages I read don't say.
+- Four seasons table: winter water, mosquitoes outside June and July, heat outside summer.
+- Castle Peak: overnight permit rule, summer water, winter terrain from an avalanche source.
+- The full February 2026 avalanche report has not been read.
 - Northbound JMT: a page from an issuing agency that lists the usual starts.
 - Inyo permit fees. The fee section did not load.
 - Current fire closures and damage for every trip. Only noted where a source mentioned it.

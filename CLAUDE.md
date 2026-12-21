@@ -13,6 +13,10 @@ Stop where Mike says stop. Only Mike's own words open the next phase.
 - Phase 2, mock: one page end to end, after Mike approves the outline. Then stop.
 - Phase 3, build out: only after Mike approves the mock. Includes the site-wide part of SWEEP.md.
 
+## Seasons
+
+Mike's direction, 2026-12-21: the site is built around four themed seasons. It opens with trips that suit current conditions, and the reader can click over to the other seasons. Differences to cover include flowers, thunderstorms, water, heat, and mosquitoes. Details are in OUTLINE.md section 1a.
+
 ## Voice
 
 - Matter of fact. Plain words, short declarative sentences, concrete nouns, understatement.

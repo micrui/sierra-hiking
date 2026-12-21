@@ -24,7 +24,7 @@ Forest and park pages cover several trips each, so read by agency.
 | 1 to 6 | https://fs.usda.gov/r05/inyo/alerts |
 | 7, 8 | https://fs.usda.gov/alerts/htnf/alerts-notices |
 | 6, 9, 19 | https://fs.usda.gov/r05/sequoia/alerts |
-| 10, 11, 13 | https://www.fs.usda.gov/r05/tahoe/alerts |
+| 10, 11, 13, 23 | https://www.fs.usda.gov/r05/tahoe/alerts |
 | 12, 14 | https://www.fs.usda.gov/r05/plumas/alerts |
 | 15 | https://fs.usda.gov/r05/stanislaus/alerts |
 | 16 | https://fs.usda.gov/r05/eldorado/alerts |
@@ -47,5 +47,6 @@ News: one search for Sierra trail, road, or access news from the last day or two
 1. Read the newest file in `sweeps/`. That is the baseline.
 2. Read the pages above. Open an alert's own page when its title is new and could touch a listed trip.
 3. Keep only what is new, changed, or lifted since the baseline and touches a listed trip or the road to it.
-4. Write `sweeps/YYYY-MM-DD.md` in the shape of the last one: changes first, then standing conditions, weather, and pages that failed or came back old.
-5. Tell Mike only if something changed that affects a listed trip, a new fire or closure appears, or a source has failed three days running. Routine weather goes in the file. On a quiet day, send nothing.
+4. Add a line saying which season the ground is in at trip 23 and why, from pages read in this run. If that suggests changing the site's season, say so. Mike decides.
+5. Write `sweeps/YYYY-MM-DD.md` in the shape of the last one: changes first, then standing conditions, weather, and pages that failed or came back old.
+6. Tell Mike only if something changed that affects a listed trip, a new fire or closure appears, or a source has failed three days running. Routine weather goes in the file. On a quiet day, send nothing.

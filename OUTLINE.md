@@ -1,10 +1,10 @@
-# Outline, draft 1
+# Outline, draft 2
 
 2026-12-21. For Mike to mark up. Nothing here is published copy.
 
 How the reading was done: pages were read through a fetch tool that returns extracted text, and some copies were a few weeks old. That is enough to choose trips. Every number gets re-read on the live page before it goes on the site.
 
-Contents: 1. Site map. 2. Trip candidates. 3. Interview questions are in [QUESTIONS.md](QUESTIONS.md). 4. Scope questions. 5. Source conflicts.
+Contents: 1. Site map. 1a. Four seasons. 2. Trip candidates. 3. Interview questions are in [QUESTIONS.md](QUESTIONS.md). 4. Scope questions. 5. Source conflicts.
 
 ## 1. Site map
 
@@ -40,7 +40,7 @@ Contents: 1. Site map. 2. Trip candidates. 3. Interview questions are in [QUESTI
 | Weather (new) | Storms, lightning, heat, smoke | Forecast and smoke links | Patterns and responses | Your off-the-pass time, your smoke line |
 | Altitude (new) | Going up at a sensible rate | Medical guidelines, slowly | Acclimatization | How it treats you, how you stage a first night |
 | River crossings (new) | When to cross, wait, or turn around | Bridge status, flow links | Assessment and technique | Your line on moving water |
-| Snow travel (new) | Early-season snow for hikers, and where it stops being hiking | Avalanche center links | Assessment | Your line on slope angle, what you carry |
+| Snow travel (new) | Snow for hikers, early season and winter | Avalanche center links | Assessment | Your line on slope angle, what you carry |
 | Bears and food storage (new) | What each agency requires | Canister rules, by area | Camp habits | Bear encounters, how you handle camp |
 | First aid (new) | What a WFR carries and handles, and when to call for help | Medical guidelines, slowly | Kit logic | Your kit, what you have actually treated |
 
@@ -61,9 +61,53 @@ Contents: 1. Site map. 2. Trip candidates. 3. Interview questions are in [QUESTI
 | Sources | The registry, readable | Every sweep updates it | Nothing | Nothing |
 | Changelog | What changed and when | Every sweep updates it | Nothing | Nothing |
 
-Suggested mock for Phase 2: How to drink. Its sources are already vetted, it changes slowly, and it needs all three kinds of statement: your threshold, agency rules, and evidence.
+Suggested mock for Phase 2: still How to drink, then Castle Peak as the first trip page, to prove the season tabs. Its sources are already vetted, it changes slowly, and it needs all three kinds of statement: your threshold, agency rules, and evidence.
 
 Your line that hygiene belongs with water held up on a first look. The Desolation study found [mild gut illness in 16.7% of travelers, none of it in people with Giardia](https://pubs.usgs.gov/publication/70111405). Its authors concluded that Giardia may be infrequent in backcountry users and that gut symptoms may have other causes. The sample was 41 people and the authors say it may not apply everywhere.
+
+## 1a. Four seasons, from Mike's note on December 21
+
+The site opens in the current season. Each season has its own look. Every trip has a spring, summer, fall, and winter tab, and the reader can click over to any of them.
+
+### How it works
+
+- **Home** leads with trips that suit the season, then the latest dated conditions note. The other three seasons are one click away.
+- **Season follows conditions, not the calendar.** Yosemite says ground at 10,000 feet and up [usually stays snowy until mid-June or later](https://www.nps.gov/yose/planyourvisit/seasons.htm), so a June trip up high can still be a spring trip. The daily sweep can suggest the change. You approve it.
+- **Trip pages** keep one shared part (where it is, permits, navigation level) and four season parts. A season with nothing to say reads "not a winter trip" and gives the reason. No filler.
+- **Theme** is color and one photo a season. Same layout all year. It works as plain pages, one address a season, with no framework.
+- **Conditions notes** say what a page said and when. They never say a trip is safe.
+
+### What changes by season
+
+Dates are for Yosemite unless noted. Each trip gets its own.
+
+| | Spring | Summer | Fall | Winter |
+|---|---|---|---|---|
+| Snow | [Snow line about 7,000 ft in May, 8,000 to 9,000 ft later in June](https://www.nps.gov/yose/planyourvisit/seasons.htm) | [After a wet winter, can last well into July up high](https://home.nps.gov/yose/planyourvisit/wilderness_safety.htm) | [First real snow usually in October](https://www.nps.gov/yose/planyourvisit/seasons.htm) | [Steady above 6,000 ft by November or December](https://www.nps.gov/yose/planyourvisit/seasons.htm) |
+| Water | [High, fast streams from snowmelt](https://home.nps.gov/yose/planyourvisit/wilderness_safety.htm) | [Small creeks can be dry by late summer](https://www.nps.gov/yose/planyourvisit/seasons.htm) | [This October: only year-round lakes and rivers reliable](https://www.nps.gov/yose/planyourvisit/wildcond.htm) | Melting snow or finding open water [TK] |
+| Storms | [Warm and sunny to cold and stormy](https://www.nps.gov/yose/planyourvisit/seasons.htm) | [Afternoon thunderstorms. The park says be over passes by noon](https://home.nps.gov/yose/planyourvisit/wilderness_safety.htm) | [Thunderstorms or snow](https://www.nps.gov/yose/planyourvisit/seasons.htm) | [Storms can pin you down for days](https://www.nps.gov/yose/planyourvisit/seasons.htm) |
+| Flowers | [Low country from March](https://www.nps.gov/yose/learn/nature/wildflowerviewing.htm) | [Tuolumne Meadows late June, highest ground from early July](https://www.nps.gov/yose/learn/nature/wildflowerviewing.htm) | [Gentians and goldenrod from late August](https://www.nps.gov/yose/learn/nature/wildflowerviewing.htm) | None to plan around |
+| Mosquitoes | [TK] | [Thick near wet ground in June and July, Emigrant Wilderness](https://fs.usda.gov/r05/stanislaus/recreation/emigrant-wilderness-highway-108-access) | [TK] | [TK] |
+| Heat | [TK] | [Yosemite Valley can reach 100°F. Tuolumne is usually in the 70s](https://www.nps.gov/yose/planyourvisit/seasons.htm) | [TK] | Cold instead |
+
+### What it changes in the site map
+
+- Seasons and snowpack becomes the page that explains the four seasons and how to tell which one you are walking into.
+- Snow travel grows from early-season snow to include winter.
+- Winter camping and avalanche basics come in as one new page, unless you want them split.
+- What to wear, How to drink, How to sleep, and Shelter each get a short part on what changes by season.
+
+### Article: One trail, four seasons
+
+Castle Peak and Peter Grubb Hut, from your example. The same ground told four times, in your voice. It also shows readers how the season tabs work.
+
+What I have so far:
+
+- Summer: [5.9 miles out and back to the summit, with a steep, rocky scramble at the top](https://www.hikingproject.com/trail/7020356/castle-peak-out-and-back). The hut is [reached by Castle Pass and the PCT](https://www.fs.usda.gov/r05/tahoe/recreation/castle-valley-road).
+- Winter: a ski guide puts the hut tour at [5.8 miles](https://backcountryskimaps.com/blog/grubb-hut-skiing/). Parking is at the Donner Summit Sno-Park, [permit needed November 1 to May 30, $15 a day or $40 a season](https://fs.usda.gov/r05/tahoe/recreation/donner-summit-snowpark). Hut booking goes through [Clair Tappaan Lodge](https://www.clairtappaanlodge.com/peter-grubb-hut).
+- Everything else about the four seasons there should come from you.
+
+The winter part has to deal with the avalanche of February 17, 2026. It [killed nine people](https://en.wikipedia.org/wiki/2026_Lake_Tahoe_avalanche) on Perry Peak, near Castle Peak, on a guided trip leaving the Frog Lake huts. The report, [as summarized by SnowBrains](https://snowbrains.com/castle-peak-avalanche-official-report/), found that the group crossed below avalanche terrain while slides were likely and did not cross one at a time. I would state it plainly in a few lines, link the [full report](https://avalanche.org/avalanche-accidents/#/report/cc583756-68b3-4e06-9fa9-769af352fc18) (I have not read it yet), and leave the rest to your winter lines. The ski guide above says nothing about avalanche hazard, so it can't be the winter source.
 
 ## 2. Trip candidates
 
@@ -104,6 +148,12 @@ Lengths are what the source gives, and they don't all measure the same thing. "O
 | 12 | Jamison Creek, Wades Lake, Mt. Elwell | [3 mi to Wades Lake, about 9 mi round trip from there to Elwell](https://geography.sierracollege.edu/backcountrypages/more/lakes_basin.html) | [June onward, per the same page](https://geography.sierracollege.edu/backcountrypages/more/lakes_basin.html) | 2 | [Plumas NF. Campfire permit for a stove](https://www.fs.usda.gov/r05/plumas/recreation/lakes-basin-recreation-area) | Backpacking allowed [only north of Mt. Elwell](https://www.fs.usda.gov/r05/plumas/recreation/lakes-basin-recreation-area) | |
 | 13 | Granite Chief from the west side | [TK] | [TK] | 3 | [No permit. Tahoe NF](https://www.fs.usda.gov/media/234184) | Dogs banned in parts May 15 to July 15. Your backyard, so you may know a better line. Obscure from this side | |
 
+### Your home ground
+
+| # | Trip | Length | Season | Level | Permit from | Notes | Mark |
+|---|---|---|---|---|---|---|---|
+| 23 | Castle Peak and Peter Grubb Hut | [5.9 mi out and back to the summit](https://www.hikingproject.com/trail/7020356/castle-peak-out-and-back) | All four, very different | 2 in summer, winter yours to set | Tahoe NF, overnight rule [TK]. [Sno-Park permit to park in winter](https://fs.usda.gov/r05/tahoe/recreation/donner-summit-snowpark) | The One trail, four seasons article | |
+
 ### Elsewhere in the range
 
 | # | Trip | Length | Season | Level | Permit from | Notes | Mark |
@@ -127,13 +177,14 @@ Looked at and left off: Desolation Wilderness (I guessed it is too well known, s
 My recommendation is first in each answer.
 
 1. Day hikes? No, except as day options on trip pages. Overnight trips are where your experience and the permit work pay off.
-2. Peaks? Only walk-ups that sit on a listed trip. No separate peak list.
-3. Winter? No winter trips. Cover early-season snow, because hikers meet it in June and July.
+2. Peaks? Only walk-ups that sit on a listed trip. Castle Peak is in, because you named it. No separate peak list.
+3. Winter: settled, it is in. Still open is how far it goes. I suggest snowshoe and ski approaches you know yourself, and no route that crosses or runs under avalanche terrain.
 4. What do you mean by the Highway 49 corridor? I took it as Nevada City to the Lakes Basin and found only four trips. If you mean the whole west slope down to Oakhurst, 15, 16, 17, and 21 could move into it.
 5. Linking to Skurka: his site [uses affiliate links](https://andrewskurka.com/guyline-tension-system-backpacking-tents-tarps-hammocks) to retailers. I read your rule as no affiliate links on our pages, with links to his articles still fine. Is that right?
 6. User-made sources (Hiking Project, High Sierra Topix trip reports): fine for picking trips. On published pages I would use them only as labeled anecdotes and take lengths from an agency or map. Agree?
 7. Hot springs and other fragile spots: name them, or leave them out? This decides trip 6.
-8. Dogs, kids, solo hiking: any of these a page? I would fold them into other pages unless you have a lot to say.
+8. Conditions notes: do you want to approve each one, or let the daily sweep post dated agency notes by itself? Your rule today is that nothing publishes without you, so I assumed you approve each one.
+9. Dogs, kids, solo hiking: any of these a page? I would fold them into other pages unless you have a lot to say.
 
 ## 5. Source conflicts to settle before publishing
 
