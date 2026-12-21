@@ -11,7 +11,7 @@ Stop where Mike says stop. Only Mike's own words open the next phase.
 - Phase 0, setup: this file and a stack proposal. Do not build the site.
 - Phase 1, outline: site map, trip candidates, interview questions, scope questions. Then stop.
 - Phase 2, mock: one page end to end, after Mike approves the outline. Then stop.
-- Phase 3, build out: only after Mike approves the mock. Includes writing SWEEP.md.
+- Phase 3, build out: only after Mike approves the mock. Includes the site-wide part of SWEEP.md.
 
 ## Voice
 
@@ -47,7 +47,7 @@ Stop where Mike says stop. Only Mike's own words open the next phase.
 - Front matter on every page: `last_reviewed`, plus a `sources` list with `url`, `publisher`, `date_checked`, and `volatility`.
 - Volatility is `high` for permits, quotas, fees, regulations, closures, and road and shuttle status. It is `low` for skills.
 - `data/sources.yaml` is the sources registry. `CHANGELOG.md` is public.
-- SWEEP.md (written in Phase 3) is the procedure a scheduled run follows: check every link; flag affiliate or tracking parameters; re-verify high-volatility facts against the issuing agency's page; flag pages past their review date; put proposed edits on a branch with a short report.
+- SWEEP.md is the procedure a scheduled run follows. It covers the daily trip sweep now, at Mike's request. In Phase 3 it grows to cover the whole site: check every link; flag affiliate or tracking parameters; re-verify high-volatility facts against the issuing agency's page; flag pages past their review date; put proposed edits on a branch with a short report.
 - Never merge or publish without Mike's approval.
 
 Front matter shape:
