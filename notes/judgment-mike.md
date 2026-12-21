@@ -24,3 +24,9 @@ He prefers "Judgment" to "Risks" as the name, and invited elaboration on the the
 ## What being present means, from Mike, 2026-12-21
 
 "Being present is simply dont be in a situation where you are trading safety for tomorrows milage, or making a flight. its enourmously difficult, but if we are packing a 7 day hike between two flights on 0 and 8, that would be better as a 4 day hike with some options to extend"
+
+## The high creek, from Mike, 2026-12-21
+
+"What I see is a high creek. The creek was on the map at mile 13. The day is now 13 miles, not 16. The buffer comes from you not needing 16 miles to meet some external constraint?"
+
+He asked whether this is too prescriptive.

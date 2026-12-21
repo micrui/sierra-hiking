@@ -44,13 +44,13 @@ Sometimes we set things up so that's unavoidable: getting over the pass before s
 
 Park advice: Yosemite says to be [over passes and off high open ground by noon](https://home.nps.gov/yose/planyourvisit/wilderness_safety.htm), because storms often come mid to late afternoon. They can come at any time.
 
-## Turning around
+## The day is now 13 miles
 
-**[Added]** Turning around is a habit, and it is hard to form. Practice it when nothing is wrong. Sit down. Eat. Look at the map. Then decide.
+What I see is a high creek. The creek was on the map at mile 13. The day is now 13 miles, not 16. The buffer comes from not needing 16 miles to meet some external constraint. *(Mike's words, tidied.)*
 
 One example from the park's rescue reports: in November 2015 a 73-year-old backpacker on the John Muir Trail got wet and cold on the second day of a week-long trip. He dropped the plan, [walked himself out, and was treated for hypothermia](https://www.nps.gov/yose/blogs/a-hike-into-winter-ends-early.htm).
 
-[MIKE: A time you turned around. What did you see, and how did the rest of the day go?]
+[MIKE: Is the creek at mile 13 a real day or an example? If real, where and when? If not, the page will call it an example.]
 
 ## Who this is not for
 
