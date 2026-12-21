@@ -17,6 +17,16 @@ Stop where Mike says stop. Only Mike's own words open the next phase.
 
 Mike's direction, 2026-12-21: the site is built around four themed seasons. It opens with trips that suit current conditions, and the reader can click over to the other seasons. Differences to cover include flowers, thunderstorms, water, heat, and mosquitoes. Details are in OUTLINE.md section 1a.
 
+## Avalanche risk
+
+Mike's rule, 2026-12-21. It applies to every page, plan, and conditions note.
+
+- If there is any avalanche risk at all, say so, say in which seasons, and link to how to assess it.
+- If the risk is unknown, say it is unknown and treat the route as avalanche terrain whenever it is snow-covered. Never write that a route is clear without a source or Mike's word.
+- Mike's lines: no peak bagging in snow, and no travel through avalanche terrain, without avalanche training. Castle Peak in winter is serious and not recommended without training.
+- Snow travel inside those limits can be fun and chill. Say that too. Plain facts, no drama.
+- Teach people to recognize avalanche terrain and stay out of it. Do not teach travel through it.
+
 ## Voice
 
 - Matter of fact. Plain words, short declarative sentences, concrete nouns, understatement.

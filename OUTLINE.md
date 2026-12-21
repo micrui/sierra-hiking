@@ -1,10 +1,10 @@
-# Outline, draft 2
+# Outline, draft 3
 
 2026-12-21. For Mike to mark up. Nothing here is published copy.
 
 How the reading was done: pages were read through a fetch tool that returns extracted text, and some copies were a few weeks old. That is enough to choose trips. Every number gets re-read on the live page before it goes on the site.
 
-Contents: 1. Site map. 1a. Four seasons. 2. Trip candidates. 3. Interview questions are in [QUESTIONS.md](QUESTIONS.md). 4. Scope questions. 5. Source conflicts.
+Contents: 1. Site map. 1a. Four seasons. 1b. Avalanche risk. 2. Trip candidates. 3. Interview questions are in [QUESTIONS.md](QUESTIONS.md). 4. Scope questions. 5. Source conflicts.
 
 ## 1. Site map
 
@@ -94,7 +94,7 @@ Dates are for Yosemite unless noted. Each trip gets its own.
 
 - Seasons and snowpack becomes the page that explains the four seasons and how to tell which one you are walking into.
 - Snow travel grows from early-season snow to include winter.
-- Winter camping and avalanche basics come in as one new page, unless you want them split.
+- Two new pages: Avalanche risk (section 1b) and Winter camping.
 - What to wear, How to drink, How to sleep, and Shelter each get a short part on what changes by season.
 
 ### Article: One trail, four seasons
@@ -107,7 +107,53 @@ What I have so far:
 - Winter: a ski guide puts the hut tour at [5.8 miles](https://backcountryskimaps.com/blog/grubb-hut-skiing/). Parking is at the Donner Summit Sno-Park, [permit needed November 1 to May 30, $15 a day or $40 a season](https://fs.usda.gov/r05/tahoe/recreation/donner-summit-snowpark). Hut booking goes through [Clair Tappaan Lodge](https://www.clairtappaanlodge.com/peter-grubb-hut).
 - Everything else about the four seasons there should come from you.
 
-The winter part has to deal with the avalanche of February 17, 2026. It [killed nine people](https://en.wikipedia.org/wiki/2026_Lake_Tahoe_avalanche) on Perry Peak, near Castle Peak, on a guided trip leaving the Frog Lake huts. The report, [as summarized by SnowBrains](https://snowbrains.com/castle-peak-avalanche-official-report/), found that the group crossed below avalanche terrain while slides were likely and did not cross one at a time. I would state it plainly in a few lines, link the [full report](https://avalanche.org/avalanche-accidents/#/report/cc583756-68b3-4e06-9fa9-769af352fc18) (I have not read it yet), and leave the rest to your winter lines. The ski guide above says nothing about avalanche hazard, so it can't be the winter source.
+The winter part has to deal with the avalanche of February 17, 2026. It [killed nine people](https://en.wikipedia.org/wiki/2026_Lake_Tahoe_avalanche) on Perry Peak, near Castle Peak, on a guided trip leaving the Frog Lake huts. The report, [as summarized by SnowBrains](https://snowbrains.com/castle-peak-avalanche-official-report/), found that the group crossed below avalanche terrain while slides were likely and did not cross one at a time. I would state it plainly in a few lines, link the [full report](https://avalanche.org/avalanche-accidents/#/report/cc583756-68b3-4e06-9fa9-769af352fc18) (I have not read it yet), and follow it with your lines from section 1b.
+
+The hut and the peak are separate calls. The peak is a side trip, and yours to rule out for anyone untrained. I have no source yet on whether the usual hut route stays clear of avalanche terrain, so the page can't call it the mellow option until you or a slope map says so. The Sierra Avalanche Center has [an avalanche observation on Castle Peak](https://www.sierraavalanchecenter.org/node/10856) from 2019 marked "obvious slide path". The ski guide above says nothing about avalanche hazard, so it can't be the winter source.
+
+## 1b. Avalanche risk, from Mike's note on December 21
+
+Every trip page says whether there is any avalanche risk, in which seasons, and how to assess it. If we don't know, the page says that and treats the trip as exposed whenever there is snow on it.
+
+### Mike's lines
+
+Drafted from your note. Fix anything I got wrong.
+
+- Snow travel can be fun and chill, inside strict limits.
+- No peak bagging in snow without avalanche training.
+- No travel through avalanche terrain without the same training.
+- Castle Peak as a side trip from the hut loop is serious in winter. Not recommended without training.
+- No 40-degree snow slope.
+
+"Training" needs a definition from you: which course, and does a partner's training count? See questions 58 to 60.
+
+### How to assess it: the page every trip links to
+
+The working order, with what I have sourced so far:
+
+1. **Is there a forecast, and what does it say?** The Sierra Avalanche Center covers the crest from [Highway 49 at Yuba Pass to Highway 4 at Ebbetts Pass](https://www.sierraavalanchecenter.org/about). The Eastern Sierra Avalanche Center's forecast points [include Virginia Lakes, Mammoth Pass, Rock Creek, South Lake, and Bishop Pass](https://www.weather.gov/rev/Avalanche_ESierra). Outside those areas I found no daily forecast.
+2. **Is the ground steep enough?** Slides are possible on slopes [steeper than 30 degrees and most common at 35 to 50](https://avalanche.org/avalanche-tutorial/avalanche-terrain.php). In a Swiss set of over 1,000 avalanches, [96% released between 30 and 50 degrees](https://avalanche.org/avalanche-encyclopedia/terrain/slope-characteristics/slope-angle/). A 40-degree slope is the middle of that range, which fits your line. Slope angle can be checked at home on a shaded map and outside with an inclinometer.
+3. **What is above you?** Flat ground can still be in the path. Slides from open or gladed slopes over about 30 degrees [flow into the lower ground below](https://avalanche.org/avalanche-encyclopedia/terrain/avalanche-terrain-exposure/avalanche-path/). The February 2026 group was [crossing below the slope](https://snowbrains.com/castle-peak-avalanche-official-report/) when it was hit.
+4. **What happens if it goes?** Gullies, creeks, cliffs, trees, and lakes [make a slide worse](https://avalanche.org/avalanche-tutorial/avalanche-terrain.php).
+5. **Do you have the training?** If not, stay off and out from under slopes over 30 degrees. That last sentence is my wording of your line. Avalanche.org keeps a [list of course providers](https://avalanche.org/avalanche-tutorial/get-the-training.php).
+
+The page teaches people to recognize the ground and stay out of it. It does not teach them to travel through it. That is what a course is for.
+
+### Exposure by trip
+
+No route has been slope-mapped yet, so I have not called any trip clear. Until a route is checked, its page says "treat as avalanche terrain when snow-covered."
+
+| Forecast | Trips |
+|---|---|
+| Inside the Sierra Avalanche Center area | 13, 16, 23 |
+| Near Eastern Sierra Avalanche Center forecast points | 2, 3 |
+| Outside the area, or I couldn't confirm coverage | 1, 4 to 12, 14, 15, 17 to 22 |
+
+This is not only a winter matter. Yosemite says winter conditions can [last well into July up high](https://home.nps.gov/yose/planyourvisit/wilderness_safety.htm) after a wet winter. Pass trips such as 1, 3, 4, 18, 20, and 21 need the note on their spring and early summer tabs too.
+
+### One thing to square with the evidence
+
+You wrote that snow can and has killed, and that otherwise it is pretty hard to get in trouble. The first half is right. On the second, Sequoia and Kings Canyon says [drowning is the primary cause of death there](https://nps.gov/seki/planyourvisit/river-safety.htm), and that spring and early summer are the most dangerous times. That fits your own rule about rushing rivers. I suggest the site names two things that kill, snow and fast water, and stays relaxed about the rest.
 
 ## 2. Trip candidates
 
@@ -178,7 +224,7 @@ My recommendation is first in each answer.
 
 1. Day hikes? No, except as day options on trip pages. Overnight trips are where your experience and the permit work pay off.
 2. Peaks? Only walk-ups that sit on a listed trip. Castle Peak is in, because you named it. No separate peak list.
-3. Winter: settled, it is in. Still open is how far it goes. I suggest snowshoe and ski approaches you know yourself, and no route that crosses or runs under avalanche terrain.
+3. Winter: settled. It is in, with your limits in section 1b. I suggest that winter tabs only describe routes that stay out of avalanche terrain, and that peaks and passes are named as needing training, with no route given.
 4. What do you mean by the Highway 49 corridor? I took it as Nevada City to the Lakes Basin and found only four trips. If you mean the whole west slope down to Oakhurst, 15, 16, 17, and 21 could move into it.
 5. Linking to Skurka: his site [uses affiliate links](https://andrewskurka.com/guyline-tension-system-backpacking-tents-tarps-hammocks) to retailers. I read your rule as no affiliate links on our pages, with links to his articles still fine. Is that right?
 6. User-made sources (Hiking Project, High Sierra Topix trip reports): fine for picking trips. On published pages I would use them only as labeled anecdotes and take lengths from an agency or map. Agree?
