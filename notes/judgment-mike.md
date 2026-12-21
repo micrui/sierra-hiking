@@ -1,6 +1,6 @@
-# Risks page, Mike's own words
+# Judgment page, Mike's own words
 
-From Mike, 2026-12-21. Source text for the risks page. Do not rewrite it. The order of hazards is his, labeled as his.
+From Mike, 2026-12-21. Source text for the Judgment page. Do not rewrite it. The order of hazards is his, labeled as his.
 
 Some hazards come with the trail. Falls kill the most people, then high water. After that it's cold, heat, rockfall, lightning, and avalanche. I'm sure with some creativity you can find another way. They're there whether you are or not. You can't fix them. You can pick your time, or go somewhere else. You should know what to do and have what you need, both in your bag and in your brain.
 
@@ -14,3 +14,9 @@ You can fix these, usually by eating something, sitting down, or turning around.
 - The habit of turning around, sitting down, and thinking things through is hard to form.
 - Who the site is not for: athletes peak bagging on schedules timed to the minute.
 - Training is whatever the reader thinks it is. The site does not define it. Avalanches kill, and training did not prevent the February 2026 deaths.
+
+## Added by Mike later on 2026-12-21
+
+He prefers "Judgment" to "Risks" as the name, and invited elaboration on the theme.
+
+"the issue is goal orientated (ad hoc, structural) thinking leading to compounding risk. I combat this by trying to be present. Connect with the land and what I am doing, right now, not looking at the clock. sometimes we set things up so thats unavoidable: getting over the pass before X to beat the weather. I generally find that to be a bad idea. stay in camp, wake up at 5, hit the pass in the early morning..."

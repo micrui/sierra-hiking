@@ -4,7 +4,7 @@
 
 Answer in any order, as roughly as you like. Voice memos transcribed are fine. Skip what bores you. The first four groups unlock the most.
 
-### Risks, hazards, and turnaround lines
+### Judgment
 1. You gave two lines: no 40-degree snow slope, and turn around at a rushing river. What are the others? Think lightning, time of day, a partner who is struggling, smoke, being alone.
 2. Tell me about a time you turned around. What did you see, and what did you do next?
 3. Was there a time you didn't turn around and should have?
@@ -95,6 +95,10 @@ Answer in any order, as roughly as you like. Voice memos transcribed are fine. S
 58 to 60. Answered 2026-12-21: training is up to the reader, and the site does not define it.
 61. On the usual way to Peter Grubb Hut in winter, is there any spot under or on a steep slope? Where do you go to avoid it?
 62. What is a fun, chill snow day for you? Where, and what makes it chill?
+
+### More for Judgment
+63. What does being present look like when you do it? Do you stop, sit, look at something in particular?
+64. You camp short of a pass and cross early. How short, and what do you do with the long afternoon?
 
 ## TK list
 

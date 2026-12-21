@@ -1,10 +1,10 @@
-# Outline, draft 4
+# Outline, draft 5
 
 2026-12-21. For Mike to mark up. Nothing here is published copy.
 
 How the reading was done: pages were read through a fetch tool that returns extracted text, and some copies were a few weeks old. That is enough to choose trips. Every number gets re-read on the live page before it goes on the site.
 
-Contents: 1. Site map. 1a. Four seasons. 1b. Risk. 2. Trip candidates. 3. Interview questions are in [QUESTIONS.md](QUESTIONS.md). 4. Scope questions. 5. Source conflicts.
+Contents: 1. Site map. 1a. Four seasons. 1b. Judgment. 2. Trip candidates. 3. Interview questions are in [QUESTIONS.md](QUESTIONS.md). 4. Scope questions. 5. Source conflicts.
 
 ## 1. Site map
 
@@ -16,7 +16,7 @@ Contents: 1. Site map. 1a. Four seasons. 1b. Risk. 2. Trip candidates. 3. Interv
 |---|---|---|---|---|
 | Home | Says what the site is and where to begin | Nothing | All of it | The opening, in your words |
 | About | Who you are, how the site is sourced, no ads or affiliate links | WFR expiry | The method | Bio, what you want said about the WFR |
-| Risks and hazards | How to think about them: what comes with the trail, what you bring, when to turn around | Nothing | All of it | Your text is in. Turnaround lines still to add |
+| Judgment | What comes with the trail, what you bring with you, being present, when to turn around | Nothing | All of it | Your text is in. Turnaround lines still to add |
 | Before you go (new) | Planning, the plan you leave with someone, how you size up a trip | Agency contact numbers | The routine | Your routine and who holds your plan |
 
 ### Living out there
@@ -111,13 +111,13 @@ The winter part has to deal with the avalanche of February 17, 2026. It [killed 
 
 The hut and the peak are separate calls, and the peak is the side trip your lines are about. The Sierra Avalanche Center has [an avalanche observation on Castle Peak](https://www.sierraavalanchecenter.org/node/10856) from 2019 marked "obvious slide path". The ski guide above says nothing about avalanche hazard, so it can't be the winter source.
 
-## 1b. Risk, from Mike's notes on December 21
+## 1b. Judgment, from Mike's notes on December 21
 
-One page carries it: risks and hazards, and how to think about them. The rest of the site stays relaxed.
+One page carries it, called Judgment. The rest of the site stays relaxed.
 
-- **The text is yours**, kept word for word in [notes/risks-page-mike.md](notes/risks-page-mike.md). It has two parts: hazards that come with the trail, and hazards you bring with you.
+- **The text is yours**, kept word for word in [notes/judgment-mike.md](notes/judgment-mike.md). It has two parts: hazards that come with the trail, and hazards you bring with you.
 - **The order is yours**, labeled as yours. No ranking from park totals. Individual incident reports show how each hazard plays out for people on foot. A first set is in [notes/incidents.md](notes/incidents.md).
-- **It takes in the old Judgment page.** Your turnaround lines are the answer to the second half.
+- **The theme is goals.** Some you pick up on the trail, some are built into the plan, and they stack. Your answer is being present, and not building a race into the day. A working draft is in [notes/judgment-draft.md](notes/judgment-draft.md).
 
 ### Avalanche
 

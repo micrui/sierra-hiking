@@ -7,3 +7,4 @@
 - Outline draft 2: four seasons, Castle Peak and Peter Grubb Hut added as trip 23.
 - Outline draft 3: avalanche risk is a standing rule for every page, with Mike's limits.
 - Outline draft 4: one risks page in Mike's words, avalanche notes only where identified, new evidence rules.
+- Outline draft 5: the risks page is now Judgment, with a working draft.

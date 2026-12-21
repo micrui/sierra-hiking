@@ -1,4 +1,4 @@
-# Incident reports for the risks page
+# Incident reports for the Judgment page
 
 Candidates read on 2026-12-21. In Mike's order. These show how a hazard plays out for people on foot. They are not a ranking and say nothing about how common each one is. No names of private people on the site.
 
