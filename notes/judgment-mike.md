@@ -20,3 +20,7 @@ You can fix these, usually by eating something, sitting down, or turning around.
 He prefers "Judgment" to "Risks" as the name, and invited elaboration on the theme.
 
 "the issue is goal orientated (ad hoc, structural) thinking leading to compounding risk. I combat this by trying to be present. Connect with the land and what I am doing, right now, not looking at the clock. sometimes we set things up so thats unavoidable: getting over the pass before X to beat the weather. I generally find that to be a bad idea. stay in camp, wake up at 5, hit the pass in the early morning..."
+
+## What being present means, from Mike, 2026-12-21
+
+"Being present is simply dont be in a situation where you are trading safety for tomorrows milage, or making a flight. its enourmously difficult, but if we are packing a 7 day hike between two flights on 0 and 8, that would be better as a 4 day hike with some options to extend"

@@ -22,13 +22,19 @@ You can fix these, usually by eating something, sitting down, or turning around.
 
 **[Added]** One goal is easy to manage. They stack. You start late, so you skip lunch. You skip lunch, so you're tired at the creek. It's afternoon now and the creek is up. Camp is on the other side, and so is tomorrow's mileage. Each step made sense. You would not have picked the last one if someone had offered it to you at breakfast.
 
-## Being here
+## Being present
 
-I combat this by trying to be present. Connect with the land and what I am doing, right now, not looking at the clock. *(Mike's words, joined from two sentences.)*
+Being present is simple. Don't be in a situation where you are trading safety for tomorrow's mileage, or for making a flight. It's enormously difficult. *(Mike's words, tidied.)*
 
-**[Added]** It is hard to do. Your head goes to wet shoes in the morning, the Monday meeting, what you told your buddies. None of that is the thing in front of you. The thing in front of you is this creek, how fast it is moving, and whether you'd cross it if nothing were waiting on the other side.
+I combat goal thinking by trying to connect with the land and what I am doing, right now, not looking at the clock. *(Mike's words, tidied.)*
 
-[MIKE: What does this look like when you do it? Do you stop, sit, look at something in particular?]
+**[Added]** Some of that you do on the trail. Most of it you do at home, when you pick the dates.
+
+## Plan the short trip
+
+Say you have a flight in on day 0 and a flight out on day 8. You could pack a 7-day hike between them. It's better as a 4-day hike with some options to extend. *(Mike's words, tidied.)*
+
+**[Added]** The 7-day version has no room in it. A storm, a high creek, or a bad knee, and you're choosing between the crossing and the flight. In the 4-day version, a day spent in camp costs you nothing. If the days go well, take the side valley.
 
 ## Don't build a race into the day
 

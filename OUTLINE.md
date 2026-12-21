@@ -17,7 +17,7 @@ Contents: 1. Site map. 1a. Four seasons. 1b. Judgment. 2. Trip candidates. 3. In
 | Home | Says what the site is and where to begin | Nothing | All of it | The opening, in your words |
 | About | Who you are, how the site is sourced, no ads or affiliate links | WFR expiry | The method | Bio, what you want said about the WFR |
 | Judgment | What comes with the trail, what you bring with you, being present, when to turn around | Nothing | All of it | Your text is in. Turnaround lines still to add |
-| Before you go (new) | Planning, the plan you leave with someone, how you size up a trip | Agency contact numbers | The routine | Your routine and who holds your plan |
+| Before you go (new) | Planning a short trip with options to extend, the plan you leave with someone, how you size up a trip | Agency contact numbers | The routine | Your routine and who holds your plan |
 
 ### Living out there
 
@@ -73,6 +73,7 @@ The site opens in the current season. Each season has its own look. Every trip h
 
 - **Home** leads with trips that suit the season, then the latest dated conditions note. The other three seasons are one click away.
 - **Season follows conditions, not the calendar.** Yosemite says ground at 10,000 feet and up [usually stays snowy until mid-June or later](https://www.nps.gov/yose/planyourvisit/seasons.htm), so a June trip up high can still be a spring trip. The daily sweep can suggest the change. You approve it.
+- **Trip lengths** follow Mike's planning rule: a short version first, then options to extend. Not one long itinerary.
 - **Trip pages** keep one shared part (where it is, permits, navigation level) and four season parts. A season with nothing to say reads "not a winter trip" and gives the reason. No filler.
 - **Theme** is color and one photo a season. Same layout all year. It works as plain pages, one address a season, with no framework.
 - **Conditions notes** say what a page said and when. They never say a trip is safe.
