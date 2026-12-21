@@ -1,0 +1,224 @@
+# Sources registry. Seeded from the Phase 1 reading.
+# date_checked is the day the page was read through a fetch tool. Some copies were weeks older.
+# Re-read the live page before publishing any number from it.
+sources:
+  - url: "https://pubs.usgs.gov/publication/70111405"
+    publisher: "US Geological Survey"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://andrewskurka.com/backcountry-navigation-skills-knowledge-checklist/"
+    publisher: "Andrew Skurka"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.nps.gov/yose/planyourvisit/jmt.htm?fullweb=1"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://yosemite.org/experience/wilderness-hub-john-muir-trail-donohue-pass"
+    publisher: "Yosemite Conservancy"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.hikingproject.com/trail/7085444/mono-pass-trail-to-summit-lake"
+    publisher: "Hiking Project (user-made)"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5195704.pdf"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/r05/inyo/permits/wilderness-permits"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/sites/nfs/files/r05/inyo/publication/alerts/05-04-50-25-03%20Food%20and%20Refuse%20Storage%20Order.pdf"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.hikingproject.com/trail/7045891/north-lake-to-south-lake-loop"
+    publisher: "Hiking Project (user-made)"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.fs.usda.gov/media/122903"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://fs.usda.gov/Internet/FSE_DOCUMENTS/stelprdb5337644.pdf"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/media/122873"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/r05/inyo/recreation/trails/blackrock-trail"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/r05/sequoia/recreation/golden-trout-wilderness"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.hikingproject.com/trail/7101845/buckeye-canyon-trail"
+    publisher: "Hiking Project (user-made)"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.fs.usda.gov/r04/humboldt-toiyabe/permits/hoover-wilderness-permits"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.highsierratopix.com/community/viewtopic.php?p=166444"
+    publisher: "High Sierra Topix (user-made)"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/snodgrass-trailhead"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/r04/humboldt-toiyabe/recreation/trails/poison-lake-trail"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/media/234878"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/r05/sequoia/recreation/domeland-wilderness"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.highsierratopix.com/community/viewtopic.php?p=182664"
+    publisher: "High Sierra Topix (user-made)"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://fs.usda.gov/r05/tahoe/recreation/baltimore-lake"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://home.chpc.utah.edu/~mcuma/images/spring04/n_yuba/index.html"
+    publisher: "Personal page, University of Utah host"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://geography.sierracollege.edu/backcountrypages/more/lakes_basin.html"
+    publisher: "Sierra College"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.fs.usda.gov/r05/plumas/recreation/lakes-basin-recreation-area"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/media/234184"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/media/130949"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://fs.usda.gov/r05/plumas/recreation/bucks-lake-wilderness"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://fs.usda.gov/r05/plumas/recreation/three-lakes-pct-tie"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd947484.pdf"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://fs.usda.gov/r05/stanislaus/recreation/emigrant-wilderness-highway-108-access"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/r05/stanislaus/wilderness"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/media/254867"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.nps.gov/yose/planyourvisit/hetch-hetchy-area-trails.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.nps.gov/yose/planyourvisit/wpres.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.nps.gov/seki/planyourvisit/rae-lakes-loop.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.nps.gov/seki/planyourvisit/wilderness_permits.htm"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/media/234871"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.hikingproject.com/trail/7012504/mineral-king-loop"
+    publisher: "Hiking Project (user-made)"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.nps.gov/seki/planyourvisit/traildesc.htm?fullweb=1"
+    publisher: "National Park Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.hikingproject.com/trail/7084562"
+    publisher: "Hiking Project (user-made)"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.fs.usda.gov/media/267424"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://www.fs.usda.gov/r05/sierra/permits/obtaining-wilderness-permit"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://andrewskurka.com/adventures/kings-canyon-high-basin-route/primary-route-section-hikes/"
+    publisher: "Andrew Skurka"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://andrewskurka.com/adventures/kings-canyon-high-basin-route/is-the-kchbr-right-for-you/"
+    publisher: "Andrew Skurka"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://andrewskurka.com/adventures/yosemite-high-route/route-overview/"
+    publisher: "Andrew Skurka"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://andrewskurka.com/guyline-tension-system-backpacking-tents-tarps-hammocks"
+    publisher: "Andrew Skurka"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://lnt.org/learn/principle-3"
+    publisher: "Leave No Trace"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.fs.usda.gov/r05/inyo/permits/wilderness-regulations"
+    publisher: "US Forest Service"
+    date_checked: 2026-12-21
+    volatility: high
+  - url: "https://gohugo.io/about/features/"
+    publisher: "Hugo"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://en.wikipedia.org/wiki/Hugo_(software)"
+    publisher: "Wikipedia"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://www.11ty.dev/blog/feed.xml"
+    publisher: "Eleventy / Build Awesome"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://stacks.cdc.gov/view/cdc/153527"
+    publisher: "CDC Stacks"
+    date_checked: 2026-12-21
+    volatility: low
+  - url: "https://andrewskurka.com/tag/backpacking-meal-recipes/"
+    publisher: "Andrew Skurka"
+    date_checked: 2026-12-21
+    volatility: low
