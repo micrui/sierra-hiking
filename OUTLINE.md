@@ -116,7 +116,7 @@ The hut and the peak are separate calls, and the peak is the side trip your line
 One page carries it: risks and hazards, and how to think about them. The rest of the site stays relaxed.
 
 - **The text is yours**, kept word for word in [notes/risks-page-mike.md](notes/risks-page-mike.md). It has two parts: hazards that come with the trail, and hazards you bring with you.
-- **The order is yours**, labeled as yours. No ranking from park totals. Individual incident reports show how each hazard plays out for people on foot. I still have to find and read those.
+- **The order is yours**, labeled as yours. No ranking from park totals. Individual incident reports show how each hazard plays out for people on foot. A first set is in [notes/incidents.md](notes/incidents.md).
 - **It takes in the old Judgment page.** Your turnaround lines are the answer to the second half.
 
 ### Avalanche

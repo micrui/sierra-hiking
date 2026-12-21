@@ -106,7 +106,7 @@ Unsourced so far. Each needs a source opened and read.
 - Mt. Whitney: rules for JMT hikers who finish at Whitney Portal. The Inyo pages I read don't say.
 - Four seasons table: winter water, mosquitoes outside June and July, heat outside summer.
 - Castle Peak: overnight permit rule, summer water, winter terrain from an avalanche source.
-- Incident reports for people on foot, one or more for each hazard on the risks page.
+- Incident reports: still missing one for a ford and one for rockfall on a trail. See notes/incidents.md.
 - Eastern Sierra Avalanche Center: exact forecast area from its own site.
 - The full February 2026 avalanche report has not been read.
 - Northbound JMT: a page from an issuing agency that lists the usual starts.
