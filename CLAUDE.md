@@ -21,8 +21,8 @@ Mike's direction, 2026-12-21: the site is built around four themed seasons. It o
 
 Mike's direction, 2026-12-21. Do not over-rotate on risk. We identify risk, we don't invent it.
 
-- One page, called Judgment, covers hazards and how to think about them. Its theme: goals, picked up on the trail or built into the plan, lead to compounding risk, and the answer is being present. Other pages don't repeat it.
-- On that page: Use my order, labeled as mine. Use individual incident reports to show how each hazard plays out for people on foot. ("My" is Mike.) His text is in `notes/judgment-mike.md`.
+- One page, called Judgment, is a short note in Mike's words. Its point: overplanning to an aggressive schedule forces bad judgment. Do not pad it. Other pages don't repeat it.
+- On that page: Use my order, labeled as mine. Use individual incident reports to show how each hazard plays out for people on foot. While the page stays a short note, those reports belong on the topic pages. ("My" is Mike.) His text is in `notes/judgment-mike.md`.
 - Where avalanche risk has been identified on a trip, by a source or by Mike, say so and say how to assess it. As of this date that is trips 2, 3, 13, 16, and 23. Do not add a warning because risk is unknown.
 - Mike's lines: no peak bagging in snow and no travel through avalanche terrain without training. Castle Peak in winter is serious and not recommended without it. Do not define training. Do not present it as protection.
 - Snow travel inside those limits can be fun and chill. Say that too.

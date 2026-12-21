@@ -30,3 +30,9 @@ He prefers "Judgment" to "Risks" as the name, and invited elaboration on the the
 "What I see is a high creek. The creek was on the map at mile 13. The day is now 13 miles, not 16. The buffer comes from you not needing 16 miles to meet some external constraint?"
 
 He asked whether this is too prescriptive.
+
+## The page is a short note, from Mike, 2026-12-21
+
+"The creek at mile 13 is like every other day during a high snow year. Snowcups on steep slopes, During my last hike? no creek was high in autumn. the challenge is now: find water haha.
+
+this page is just a note on judgement, and what forces bad judgments in my mind is overplanning to an agressive schedule. hike your hike, but hitting miles and ending exhausted makes everything worse. accidents with fragile lightweight gear, bad decisions for crossings, catching a rock and going for a tumble. all these have happened to me"

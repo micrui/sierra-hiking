@@ -100,6 +100,10 @@ Answer in any order, as roughly as you like. Voice memos transcribed are fine. S
 63. Answered 2026-12-21: not trading safety for tomorrow's mileage or a flight. Plan a 4-day hike with options to extend, not 7 days between two flights.
 64. You camp short of a pass and cross early. How short, and what do you do with the long afternoon?
 
+### From your last note
+65. Gear, a crossing, and a tumble have all happened to you. Pick one: where was it, and how tired were you?
+66. On your last hike, in the fall, where did you find water, and what was dry that you expected to be running?
+
 ## TK list
 
 Unsourced so far. Each needs a source opened and read.

@@ -85,7 +85,7 @@ Dates are for Yosemite unless noted. Each trip gets its own.
 | | Spring | Summer | Fall | Winter |
 |---|---|---|---|---|
 | Snow | [Snow line about 7,000 ft in May, 8,000 to 9,000 ft later in June](https://www.nps.gov/yose/planyourvisit/seasons.htm) | [After a wet winter, can last well into July up high](https://home.nps.gov/yose/planyourvisit/wilderness_safety.htm) | [First real snow usually in October](https://www.nps.gov/yose/planyourvisit/seasons.htm) | [Steady above 6,000 ft by November or December](https://www.nps.gov/yose/planyourvisit/seasons.htm) |
-| Water | [High, fast streams from snowmelt](https://home.nps.gov/yose/planyourvisit/wilderness_safety.htm) | [Small creeks can be dry by late summer](https://www.nps.gov/yose/planyourvisit/seasons.htm) | [This October: only year-round lakes and rivers reliable](https://www.nps.gov/yose/planyourvisit/wildcond.htm) | Melting snow or finding open water [TK] |
+| Water | [High, fast streams from snowmelt](https://home.nps.gov/yose/planyourvisit/wilderness_safety.htm) | [Small creeks can be dry by late summer](https://www.nps.gov/yose/planyourvisit/seasons.htm) | [This October: only year-round lakes and rivers reliable](https://www.nps.gov/yose/planyourvisit/wildcond.htm). Mike's last fall hike: no high creeks, the challenge was finding water | Melting snow or finding open water [TK] |
 | Storms | [Warm and sunny to cold and stormy](https://www.nps.gov/yose/planyourvisit/seasons.htm) | [Afternoon thunderstorms. The park says be over passes by noon](https://home.nps.gov/yose/planyourvisit/wilderness_safety.htm) | [Thunderstorms or snow](https://www.nps.gov/yose/planyourvisit/seasons.htm) | [Storms can pin you down for days](https://www.nps.gov/yose/planyourvisit/seasons.htm) |
 | Flowers | [Low country from March](https://www.nps.gov/yose/learn/nature/wildflowerviewing.htm) | [Tuolumne Meadows late June, highest ground from early July](https://www.nps.gov/yose/learn/nature/wildflowerviewing.htm) | [Gentians and goldenrod from late August](https://www.nps.gov/yose/learn/nature/wildflowerviewing.htm) | None to plan around |
 | Mosquitoes | [TK] | [Thick near wet ground in June and July, Emigrant Wilderness](https://fs.usda.gov/r05/stanislaus/recreation/emigrant-wilderness-highway-108-access) | [TK] | [TK] |
@@ -118,7 +118,7 @@ One page carries it, called Judgment. The rest of the site stays relaxed.
 
 - **The text is yours**, kept word for word in [notes/judgment-mike.md](notes/judgment-mike.md). It has two parts: hazards that come with the trail, and hazards you bring with you.
 - **The order is yours**, labeled as yours. No ranking from park totals. Individual incident reports show how each hazard plays out for people on foot. A first set is in [notes/incidents.md](notes/incidents.md).
-- **The theme is goals.** Some you pick up on the trail, some are built into the plan, and they stack. Your answer is being present, and not building a race into the day. A working draft is in [notes/judgment-draft.md](notes/judgment-draft.md).
+- **It is a short note.** The point is overplanning to an aggressive schedule. Working draft: [notes/judgment-draft.md](notes/judgment-draft.md). Incident reports go to the topic pages they fit, such as River crossings and Weather.
 
 ### Avalanche
 
