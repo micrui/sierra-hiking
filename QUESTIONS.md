@@ -97,7 +97,7 @@ Answer in any order, as roughly as you like. Voice memos transcribed are fine. S
 62. What is a fun, chill snow day for you? Where, and what makes it chill?
 
 ### More for Judgment
-63. Answered 2026-12-21: not trading safety for tomorrow's mileage or a flight. Plan a 4-day hike with options to extend, not 7 days between two flights.
+63. Answered 2026-12-21: not trading safety for tomorrow's mileage or a flight. Plan a 5-day hike (4 in his first note) with options to extend, not 7 days between two flights.
 64. You camp short of a pass and cross early. How short, and what do you do with the long afternoon?
 
 ### From your last note
